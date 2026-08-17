@@ -1,0 +1,23 @@
+ANÁLISE LABORATORIAL DE QUALIDADE DA ÁGUA
+Condomínio Flórida Penthouses - Landmark Nações Unidas
+Publicado em 22/12/2025 - Laboratório PróLab Biotecnologia
+
+Amostra: Água Tratada - Reservatório Inferior
+Data de coleta: 04/12/2025
+Amostra nº: 24354-1/2025.0
+
+RESULTADOS:
+- Cloro Residual Livre: 0,62 mg/L (limite: 0,2 a 5 mg/L) - dentro do padrão
+- Temperatura: 23,5°C
+- Aspecto: Límpido
+- Dureza Total: 70,0 mg/L (máx: 300 mg/L) - dentro do padrão
+- Ferro Total: <0,20 mg/L (máx: 0,3 mg/L) - dentro do padrão
+- Fluoreto: 1,31 mg/L (máx: 1,5 mg/L) - dentro do padrão
+- Nitrato: 1,70 mg/L (máx: 10 mg/L) - dentro do padrão
+- Sulfato Total: <5,0 mg/L (máx: 250 mg/L) - dentro do padrão
+- Turbidez: <1,0 NTU (máx: 5 NTU) - dentro do padrão
+- Bactérias Heterotróficas: <1 UFC/mL - dentro do padrão
+- Coliformes Totais: Ausência - dentro do padrão
+- Escherichia coli: Ausência - dentro do padrão
+
+CONCLUSÃO: Todos os parâmetros analisados estão em conformidade com a Portaria GM/MS nº 888/2021. Água aprovada em todos os testes.

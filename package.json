@@ -1,0 +1,16 @@
+{
+  "name": "condo-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot para assistente de informação de condomínio",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "ingest": "node scripts/ingest.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "twilio": "^5.3.0"
+  }
+}
