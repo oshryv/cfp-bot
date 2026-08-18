@@ -1,7 +1,8 @@
 {
   "functions": {
     "api/ingest.js": {
-      "includeFiles": "documentos/**"
+      "includeFiles": "documentos/**",
+      "maxDuration": 60
     }
   }
 }
